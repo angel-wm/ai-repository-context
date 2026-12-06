@@ -1,5 +1,9 @@
 # AI Repository Context
 
+[Ver versión en español](README.es.md)
+
+[![Latest GitHub release](https://img.shields.io/github/v/release/angel-wm/ai-repository-context?logo=github)](https://github.com/angel-wm/ai-repository-context/releases/latest) [![License CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-blue)](LICENSE)
+
 AI Repository Context is a small, open Markdown convention for humans, AI assistants, and other tools. A root-level `REPO_CONTEXT.md` maps existing project sources, explains their authority, and says when to read them.
 
 Project context is often spread across state records, plans, architecture, decisions, and evidence. The map helps readers find the relevant information without rediscovering the documentation structure or reading everything.
