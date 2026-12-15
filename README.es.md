@@ -16,6 +16,19 @@ flowchart TD
     B --> C["Fuentes del proyecto"]
 ```
 
+## Pregunta en lenguaje natural
+
+Pregunta como lo harías normalmente. No necesitas conocer rutas de archivos, números de tickets ni términos propios del proyecto. Cuando el asistente tenga el mapa, podrá usar tu pregunta para localizar las fuentes pertinentes.
+
+| Tú preguntas | Qué conviene consultar |
+| --- | --- |
+| ¿En qué quedamos? | El trabajo en curso y los últimos avances registrados |
+| ¿Qué sigue? | Los planes, las dependencias y las aprobaciones necesarias |
+| ¿Por qué lo hicimos así? | La decisión original, sus motivos y los cambios posteriores |
+| ¿Ya se puede publicar? | Los criterios de publicación y los resultados de las pruebas de esa versión |
+
+Si hay varias tareas que podrían responder a «¿En qué quedamos?», el asistente puede enumerarlas y preguntarte a cuál te refieres.
+
 ## Cómo adoptar la convención
 
 1. Copia la [plantilla reutilizable](templates/REPO_CONTEXT.md) a la raíz del repositorio que va a adoptarla y guárdala como `REPO_CONTEXT.md`.
@@ -48,11 +61,19 @@ Respeta las lecturas obligatorias y las reglas de aprobación del proyecto.
 
 La [especificación original en inglés](SPEC.md) es la única definición normativa. Los casos ficticios incluyen extractos de todas las fuentes a las que remiten. Los [casos adicionales de validación](examples/generalization-validation.md) y la [investigación con la lista de comprobación manual](docs/research.md) están disponibles en inglés.
 
-La [medición de lectura](docs/reading-cost.md) compara seis consultas con y sin mapa en un ejemplo pequeño. Si ya conoces la sección exacta, el mapa puede añadir trabajo.
+Puedes consultar los ejemplos originales en inglés de una [aplicación de notas por funcionalidades](examples/feature-based.md) y un [proyecto de talleres por fases](examples/phase-based.md).
 
-## Estado y mantenimiento
+## ¿Cuándo resulta útil un mapa?
+
+Usa un mapa cuando cueste encontrar la fuente adecuada o determinar cuál tiene autoridad. En un proyecto pequeño, una sola fila puede enlazar al registro que reúne el trabajo activo, el último cierre y los planes. Agrupa los temas sin documentación solo si se consultan en las mismas circunstancias. La [comparación de seis consultas](docs/reading-cost.md) muestra cuánto texto añade el mapa en un proyecto pequeño.
+
+## Estado
+
+El repositorio es público.
 
 La [especificación](SPEC.md) define la propuesta abierta **0.1**. Las [etiquetas Git](https://github.com/angel-wm/ai-repository-context/tags) y las [releases de GitHub](https://github.com/angel-wm/ai-repository-context/releases), cuando existen, identifican versiones fijas. Consulta una de ellas si necesitas reproducir una versión concreta, porque `main` puede seguir cambiando.
+
+## Mantenimiento del paquete
 
 Cada cambio documental constituye una unidad de trabajo. El repositorio carece de un gestor de tareas, un ciclo de entrega formal y una cola mantenida. Al realizar un cambio, comprueba que la especificación, la plantilla y los ejemplos sigan siendo coherentes y aplica la [lista de comprobación manual](docs/research.md#manual-acceptance-checklist) antes de la entrega.
 

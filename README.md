@@ -16,6 +16,19 @@ flowchart TD
     B --> C["Project sources"]
 ```
 
+## Ask in natural language
+
+Ask as you normally would. You don't need file paths, ticket numbers or project terminology. Once an assistant has the map, it can use your question to find the relevant sources.
+
+| You ask | What to check |
+| --- | --- |
+| Where did we leave off? | Active work and the latest recorded progress |
+| What should we do next? | Plans, dependencies and required approvals |
+| Why did we do it this way? | The original decision, its rationale and any later changes |
+| Is this ready to publish? | Release criteria and test results for the version in question |
+
+If several tasks fit “where we left off,” the assistant can list them and ask which one you mean.
+
 ## Adopt the convention
 
 1. Copy the reusable [templates/REPO_CONTEXT.md](templates/REPO_CONTEXT.md) into the adopting repository as root-level `REPO_CONTEXT.md`.
@@ -47,7 +60,7 @@ Preserve the repository's required reading and approval rules throughout.
 - [Generalization validation](examples/generalization-validation.md): four additional fictional work models and edge cases.
 - [Research and manual acceptance checklist](docs/research.md): alternatives, rationale, and bounded validation.
 
-Each fictional example includes every source it references.
+Each fictional example includes every source it references. Spanish readers can also consult the [translated specification](docs/es/especificacion.md) and [adoption guide](docs/es/guia-adopcion.md).
 
 ## When is a map useful?
 
