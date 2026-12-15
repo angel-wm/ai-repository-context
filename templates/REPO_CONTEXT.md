@@ -2,44 +2,47 @@
 
 ## Project
 
-- Project: REPLACE with the name and a short purpose, or only the description link.
+- Project: REPLACE with name and purpose.
 - Convention version: **0.1**.
-- Description: REPLACE with a relative link to the existing project description.
-- Work Unit: REPLACE with the native term; this creates no new lifecycle.
-- Work Model: REPLACE with a link to native working/lifecycle rules, or an explicit absence.
+- Description: REPLACE with a project description link.
+- Work Unit: REPLACE with the native term.
+- Work Model: REPLACE with working rules link or explicit absence.
 
 ## Published state
 
-Publication/handoff source: REPLACE with an existing source, or **Not documented**.
-Repository/ref: REPLACE with the project's declared handoff location, or **Not documented**; do not copy a latest commit or release value.
+- Handoff source: REPLACE with link or **Not documented**.
+- Repository/ref: REPLACE with declared location or **Not documented**.
 
-Remote readers describe only the published snapshot retrieved; unseen local work is **Unknown**. Unclear provenance does not establish publication. Local readers distinguish working changes, commits, and publication evidence; clean or committed does not mean published. Report the visible snapshot and qualify cached remote comparisons.
+Report the verified snapshot. Remote readers leave unseen local work **Unknown**. Distinguish local changes, commits and verified publication. Qualify cached comparisons. Never copy a latest commit or release.
 
 ## Source map
 
-Replace each source cell with a relative Markdown link, section reference, explained selection rule, or explicit absence. Replace authority and reading conditions with the project's actual meanings. One source may cover several topics.
+Use relative links to specific sections, explain selectors, and adapt authority and reading conditions. Merge topics with shared sources, authority and reading conditions. For example, if the project maintains neither plans nor decisions, replace both rows with:
+
+`| Planned Work / Decisions | Not documented | No maintained source | Planning or rationale |`
 
 | Topic / purpose | Source | Authority | Read when |
 | --- | --- | --- | --- |
-| State / Current Work | REPLACE: native state source and active-unit selection rule | REPLACE: authority for work state | State questions; selecting work to review or plan |
-| Last Completed Work | REPLACE: native completion record and selection rule | REPLACE: authority for completion | Latest completion is relevant |
-| Planned Work | REPLACE: existing roadmap or queue | REPLACE: authority for recorded plans | Planning next work; this is not authorization |
-| Architecture | REPLACE: relevant structure/design source | REPLACE: intended or implemented architecture | Architecture questions or affected changes |
-| Decisions | REPLACE: log, selected record, equivalent source, or absence | REPLACE: authority for recorded decisions | Rationale or a historical decision matters |
-| Validation / Evidence | REPLACE: selected unit's evidence and baseline | REPLACE: recorded results or supporting observations | Reviewing work or auditing evidence |
+| Current Work | REPLACE with state and active selector | Work state | Status or selection |
+| Last Completed Work | REPLACE with completion record and selector | Native completion | Latest closure |
+| Planned Work | REPLACE with roadmap or queue | Plans only | Planning |
+| Architecture | REPLACE with design section | Intended or implemented structure | Design questions |
+| Decisions | REPLACE with decision index or records | Recorded rationale | History |
+| Validation / Evidence | REPLACE with unit and baseline selector | Results for that baseline | Review or audit |
 
-Use **None** only for explicitly recorded absence; **Not documented** for no maintained source; **Unknown** when the available information cannot establish the answer. Missing documentation is not proof of absence.
+**None** = explicit absence. **Not documented** = no maintained source. **Unknown** = insufficient information.
 
 ## Loading rules
 
-- Read applicable repository guidance, this map, and task-required sources. Preserve native reading requirements and approval rules.
-- State: read state and relevant work records; expand to the latest completion only if useful.
-- Review: select the unit from native state; read its contract, scope, and evidence; expand to affected architecture, decisions, or code.
-- Plan: read state, plans, and work-model rules; add required predecessor closeout and dependencies.
-- Architecture: read the relevant section; add supporting code, specifications, or decisions only as needed.
-- History: search the decision index or source; read the selected decision and supersession chain.
-- Evidence: select the unit and baseline; follow only relevant report/review references.
-- Resolve links relative to this map. Explain selectors; a directory or pattern never means read everything.
-- Apply declared topic authority to conflicts and report unresolved disagreement. Identify inaccessible references; do not silently replace authoritative information with a summary.
-- Stop when sources support the answer or establish a specific gap. Do not recursively load all linked documentation.
-- Update this map for changed locations, authority, or reading rules; update routine state in its existing sources.
+- Follow applicable guidance, required reading and approvals. References alone grant no permission.
+- Use requested units and baselines when allowed. Consult native state for missing selectors, status, dependencies or authority. Report ambiguous candidates instead of guessing.
+- State: read relevant work records, adding the latest completion only if helpful.
+- Review: check selected contracts, scope and evidence. Expand to affected design, decisions or code as needed.
+- Plan: check state, plans, work rules, dependencies and required closeouts.
+- Architecture: start with the relevant section.
+- History: follow the selected decision and its successors.
+- Evidence: match unit and baseline before opening related reports.
+- Resolve links from this map. Directories and patterns never imply bulk reading.
+- Apply topic authority. Report unresolved conflicts and inaccessible sources without silently substituting summaries.
+- Reuse applicable context within the task. Recheck mutable facts when freshness matters.
+- Stop at a supported answer or a specific gap. Keep routine status in native sources. Update this map when references, authority or rules change.

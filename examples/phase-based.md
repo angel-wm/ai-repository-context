@@ -47,14 +47,14 @@ publication evidence; clean or committed is not proof of publication.
 | Planned Work | [Plan](ROADMAP.md#plan); select the next planned phase | Authoritative for phase order and plans, not execution permission | Planning next work |
 | Architecture | [Structure](NOTES.md#structure) | Authoritative for intended project structure | Architecture questions or affected work |
 | Decisions | [Decisions](NOTES.md#decisions); select the relevant decision ID | Authoritative for recorded decisions | Rationale or decision history matters |
-| Validation / Evidence | [Closeout](NOTES.md#design-closeout) or [current checks](NOTES.md#build-checks), selected by phase and baseline from state | Records phase checks and closure evidence at the named baseline | Reviewing a phase or auditing evidence |
+| Validation / Evidence | [Closeout](NOTES.md#design-closeout) or [current checks](NOTES.md#build-checks), match phase and baseline, resolving missing details from state | Records phase checks and closure evidence at the named baseline | Reviewing a phase or auditing evidence |
 
 ## Loading rules
 
 - Read applicable guidance and preserve roadmap rules and handoff
   requirements.
 - State: read State; load the last closeout only when relevant.
-- Review: select the current phase; read its roadmap scope and matching
+- Review: use the requested phase or resolve the current phase from State; read its roadmap scope and matching
   checks, then affected structure or decisions.
 - Plan: read state, roadmap rules, and the next phase's scope. Include
   required predecessor closeout and dependencies; a plan does not

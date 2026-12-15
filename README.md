@@ -2,7 +2,7 @@
 
 [Ver versión en español](README.es.md)
 
-[![Latest GitHub release](https://img.shields.io/github/v/release/angel-wm/ai-repository-context?logo=github)](https://github.com/angel-wm/ai-repository-context/releases/latest) [![License CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-blue)](LICENSE)
+[![Latest GitHub release](https://img.shields.io/github/v/release/angel-wm/ai-repository-context?logo=github)](https://github.com/angel-wm/ai-repository-context/releases/latest) [![License CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-blue)](LICENSE) [![Convention 0.1](https://img.shields.io/badge/Convention-0.1-374151)](SPEC.md)
 
 AI Repository Context is a small, open Markdown convention for humans, AI assistants, and other tools. A root-level `REPO_CONTEXT.md` maps existing project sources, explains their authority, and says when to read them.
 
@@ -48,6 +48,10 @@ Preserve the repository's required reading and approval rules throughout.
 - [Research and manual acceptance checklist](docs/research.md): alternatives, rationale, and bounded validation.
 
 Each fictional example includes every source it references.
+
+## When is a map useful?
+
+Use a map when finding the right source or resolving its authority takes effort. In a small project, a single work log can cover active work, the latest closure and plans in one row. Group undocumented topics only when they share the same reading conditions. See the [six-question reading comparison](docs/reading-cost.md) for the cost of a map on a tiny project.
 
 ## Status
 

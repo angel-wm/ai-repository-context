@@ -63,7 +63,7 @@ La tabla del mapa debe conservar cuatro columnas. Estos son los encabezados y si
 
 La autoridad se limita al tema y a la versión observada. Una decisión establece lo que se registró. Un informe registra resultados para su referencia indicada. Un resumen conserva su papel de apoyo frente a la fuente autorizada.
 
-Resuelve los enlaces desde el mapa. Selecciona la unidad de trabajo en la fuente de estado antes de abrir sus documentos y explica cómo se selecciona. Un directorio o patrón solo indica una ubicación. En una fuente extensa, consulta la sección o el registro pertinente.
+Resuelve los enlaces desde el mapa. Explica cómo se selecciona cada registro. En documentos extensos, prefiere enlaces directos a las secciones. Un directorio o patrón solo indica una ubicación.
 
 Si dos fuentes discrepan, aplica la autoridad declarada para ese tema e indica cualquier desacuerdo que siga abierto. Si una referencia falta o resulta inaccesible, identifica qué contexto se pierde y avanza hasta donde permitan las fuentes disponibles. Si usas un resumen como apoyo, indica que la fuente autorizada sigue sin consultarse.
 
@@ -71,7 +71,11 @@ Actualiza el mapa cuando cambien las ubicaciones, la autoridad o las reglas de l
 
 ## Lectura progresiva
 
-Empieza por las instrucciones aplicables, el mapa y las fuentes necesarias para la tarea. Respeta las lecturas obligatorias y las reglas de aprobación propias del proyecto.
+Empieza por las instrucciones aplicables, el mapa y las fuentes necesarias para la tarea. Respeta las lecturas obligatorias y las reglas de aprobación propias del proyecto. Interpreta cada referencia dentro de su alcance. Un enlace a una incidencia, ejemplo o plan por sí solo no autoriza acciones.
+
+Usa directamente la unidad o versión solicitada cuando las reglas lo permitan. Consulta el estado del proyecto para completar la selección o verificar el estado, las dependencias o la autoridad cuando corresponda. Si varias unidades encajan, indica cuáles y limita la revisión al alcance solicitado.
+
+Reutiliza la información durante la tarea mientras sigan siendo aplicables la fuente y la versión consultadas. Vuelve a comprobar los datos cambiantes cuando su vigencia afecte la respuesta o la acción.
 
 | Tarea | Lectura inicial | Amplía si hace falta |
 | --- | --- | --- |

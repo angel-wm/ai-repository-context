@@ -14,6 +14,17 @@ Crea un mapa cuando las fuentes del repositorio ya existen y cuesta saber cuál 
 
 Registra **None** si hay constancia de que un elemento no existe, **Not documented** si falta una fuente mantenida y **Unknown** si la información disponible no permite responder. Conserva estas distinciones al adaptar los ejemplos.
 
+## Mapa para un proyecto pequeño
+
+Si un único registro documenta el trabajo activo, los cierres y los planes con la misma autoridad, puedes sustituir tres filas por una. Si tampoco mantienes documentos de arquitectura o decisiones, agrupa esas dos ausencias. Conserva las demás filas y las cuatro secciones de la plantilla.
+
+| Topic / purpose | Source | Authority | Read when |
+| --- | --- | --- | --- |
+| Current Work / Last Completed Work / Planned Work | `README.md#trabajo` · usa las entradas activas, el último cierre o la cola según la pregunta | Registro de trabajo | Estado, cierre o planificación |
+| Architecture / Decisions | Not documented | Sin fuente mantenida | Diseño o motivos |
+
+Si una fuente cambia de autoridad o requiere una selección distinta, separa las filas. En el mapa real, convierte la ruta en un enlace relativo a la sección.
+
 ## Ejemplo por fases
 
 En **Workshop Planner**, un proyecto ficticio para organizar talleres, el estado en `CURRENT_STATE.md` selecciona la fase activa y el último cierre. `ROADMAP.md` conserva las reglas y la secuencia de fases. `NOTES.md` reúne los extractos de estructura, decisiones y evidencia.
@@ -30,7 +41,7 @@ El [ejemplo por fases en inglés](../../examples/phase-based.md) incluye el mapa
 
 En **Pocket Notes**, una aplicación ficticia de notas personales, `FEATURES.md` conserva los estados, los criterios y las finalizaciones. `docs/DESIGN.md` contiene la estructura y las decisiones. `docs/EVIDENCE.md` registra comprobaciones y revisiones para una funcionalidad y una referencia concretas.
 
-Para revisar **F2**, selecciona la funcionalidad y sus condiciones en `FEATURES.md`. Busca luego en `docs/EVIDENCE.md` la evidencia de F2 para su referencia **N2**. La comprobación aprobada para **F1** en **N1** solo cubre ese trabajo. Para F2 en N2 siguen sin ejecutarse las comprobaciones y no hay una revisión registrada. Detén la lectura en ese punto si la tarea consiste en confirmar su evidencia.
+Si solo te preguntan por las pruebas de **F2 en N2**, puedes ir directamente al registro de evidencia. Para revisar el contrato de **F2**, selecciona la funcionalidad y sus condiciones en `FEATURES.md`. Busca luego en `docs/EVIDENCE.md` la evidencia de F2 para su referencia **N2**. La comprobación aprobada para **F1** en **N1** solo cubre ese trabajo. Para F2 en N2 siguen sin ejecutarse las comprobaciones y no hay una revisión registrada. Detén la lectura en ese punto si la tarea consiste en confirmar su evidencia.
 
 El [ejemplo por funcionalidades en inglés](../../examples/feature-based.md) muestra el mapa y los extractos. Los [casos adicionales](../../examples/generalization-validation.md) ejercitan la misma convención con sprints, releases, investigación y operaciones.
 

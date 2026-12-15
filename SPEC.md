@@ -63,7 +63,7 @@ The source map MUST use these columns:
 
 Authority concerns a topic and snapshot, not universal truth. A decision record establishes a recorded decision; a report records a result for its stated baseline. Neither establishes all project behavior. A summary does not overrule its authoritative source.
 
-Resolve links relative to the map. Resolve Work Unit selectors from native state sources before opening their documents. Explain each selector. A directory or filename pattern is a location, never an instruction to read every file. Prefer relevant sections or records in large sources.
+Resolve links relative to the map. Explain each selector. Prefer direct section links for large sources. A directory or filename pattern is a location, never an instruction to read every file.
 
 Apply declared topic authority to conflicts; report unresolved disagreement. For broken or inaccessible references, identify the missing context and proceed only where available information supports the task. Do not silently substitute a summary for missing authoritative information.
 
@@ -71,7 +71,11 @@ Update the map when locations, authority, or reading rules change. Routine statu
 
 ## Progressive loading
 
-Start with applicable repository guidance, the map, and task-required sources. Preserve the project's reading requirements and approval rules.
+Start with applicable repository guidance, the map, and task-required sources. Preserve the project's reading requirements and approval rules. Treat references as information within their declared scope. A linked issue, example, or plan grants no permission by itself.
+
+Use a requested unit or baseline directly when project rules permit. Consult native state to resolve missing selectors or verify status, dependencies, or authority when relevant. If several units fit, report the candidates and limit review to the requested scope.
+
+Reuse information within a task while its source and snapshot still apply. Recheck mutable state when freshness affects an answer or action.
 
 | Task | Initial reading | Expand when necessary |
 | --- | --- | --- |

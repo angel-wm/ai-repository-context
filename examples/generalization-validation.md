@@ -6,7 +6,7 @@ Reading paths: [sprint](#sprint-task-routes), [release](#release-task-routes), [
 
 ## Shared reading contract
 
-The four sample maps use the existing sections and columns, without profiles or new fields. Preserve native rules; select units from native state before opening their evidence. A topic qualifier distinguishes container and item questions where needed; it introduces no universal hierarchy or ordering. Interpret review scope as the unit's native contract, protocol, or procedure; there need not be an implementation.
+The four sample maps use the existing sections and columns, without profiles or new fields. Preserve native rules. Use explicit units and baselines when allowed. Resolve missing selectors from native state. A topic qualifier distinguishes container and item questions where needed; it introduces no universal hierarchy or ordering. Interpret review scope as the unit's native contract, protocol, or procedure; there need not be an implementation.
 
 Read applicable guidance, the map, and task-selected sections. Apply declared topic authority, report unresolved conflicts, and identify unavailable references without replacing them with summaries. Stop at a supported answer or a specific gap. No directory, link chain, or evidence index requires blanket reading. All routes below apply this contract; their stops exclude unrelated records unless the task requires expansion.
 
@@ -43,7 +43,7 @@ publication evidence; qualify cached comparisons.
 | Planned Work | [State](ITERATIONS.md#state); select planned sprints or backlog items | Plans, not start permission | Planning |
 | Architecture | [Structure](NOTES.md#structure) | Intended structure | Structure questions or affected scope |
 | Decisions | [Decisions](NOTES.md#decisions); select D1 or D2 and its successor | Recorded rationale | Decision history |
-| Validation / Evidence | [Evidence](NOTES.md#evidence); match sprint or item and baseline selected from state/completions | Results for that unit/baseline | Review or evidence audit |
+| Validation / Evidence | [Evidence](NOTES.md#evidence); match the requested sprint or item and baseline, using state/completions for missing selectors | Results for that unit/baseline | Review or evidence audit |
 
 ## Loading rules
 

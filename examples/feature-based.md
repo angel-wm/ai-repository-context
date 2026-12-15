@@ -54,7 +54,7 @@ commits, and publication evidence.
 - Read applicable guidance and preserve the feature rules.
 - State: read feature state; add the latest completion only if it
   explains the answer.
-- Review: select the active feature; read its contract, relevant
+- Review: use the requested feature or resolve current work from State; read its contract, relevant
   evidence, and affected design sections.
 - Plan: read state and rules; then the queued feature's contract and
   dependencies. Queued is not authorized.
@@ -62,8 +62,8 @@ commits, and publication evidence.
   contract references.
 - History: select a decision ID; follow its supersession references if
   present.
-- Evidence: select feature and baseline; other checks or reviews do not
-  establish its validity.
+- Evidence: match the requested feature and baseline directly. Resolve
+  missing details from State and Handoff or Completions as applicable.
 - Resolve links relative to this map. Patterns and headings are
   selectors, not bulk-reading instructions.
 - Apply topic authority; report unresolved conflicts, missing

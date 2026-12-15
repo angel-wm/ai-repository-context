@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-[![Última versión publicada](https://img.shields.io/github/v/release/angel-wm/ai-repository-context?logo=github)](https://github.com/angel-wm/ai-repository-context/releases/latest) [![Licencia CC0-1.0](https://img.shields.io/badge/Licencia-CC0--1.0-blue)](LICENSE)
+[![Última versión publicada](https://img.shields.io/github/v/release/angel-wm/ai-repository-context?logo=github)](https://github.com/angel-wm/ai-repository-context/releases/latest) [![Licencia CC0-1.0](https://img.shields.io/badge/Licencia-CC0--1.0-blue)](LICENSE) [![Convención 0.1](https://img.shields.io/badge/Convenci%C3%B3n-0.1-374151)](docs/es/especificacion.md)
 
 AI Repository Context es una convención abierta y ligera de Markdown para personas, asistentes de IA y otras herramientas. Un archivo `REPO_CONTEXT.md` en la raíz indica qué fuentes existentes consultar, qué autoridad tiene cada una y cuándo leerla.
 
@@ -47,6 +47,8 @@ Respeta las lecturas obligatorias y las reglas de aprobación del proyecto.
 | Adaptar la plantilla y entender cómo se usa en proyectos por fases o por funcionalidades | [Guía de adopción y ejemplos](docs/es/guia-adopcion.md) |
 
 La [especificación original en inglés](SPEC.md) es la única definición normativa. Los casos ficticios incluyen extractos de todas las fuentes a las que remiten. Los [casos adicionales de validación](examples/generalization-validation.md) y la [investigación con la lista de comprobación manual](docs/research.md) están disponibles en inglés.
+
+La [medición de lectura](docs/reading-cost.md) compara seis consultas con y sin mapa en un ejemplo pequeño. Si ya conoces la sección exacta, el mapa puede añadir trabajo.
 
 ## Estado y mantenimiento
 
